@@ -1,0 +1,79 @@
+domain,tier,brand_or_target,country,ip_seen,resolves_3dec,registrar,registered,name_servers,evidence
+govma.cc,1,Royaume du Maroc - Ministère de la Justice (amendes routières),MA,94.183.182.143,94.183.182.143,Gname.com Pte. Ltd. (IANA 1923),2026-11-26,A12.SHARE-DNS.COM / B12.SHARE-DNS.NET,already in sister_domains.csv
+visacsv.cc,1,Visa,CR (inferred),43.164.197.64,43.164.197.64,Dynadot Inc (IANA 472),2026-09-17,A3.SHARE-DNS.COM / B3.SHARE-DNS.NET,already in sister_domains.csv
+visasvc.cc,1,Visa,CR (inferred),94.183.182.143,94.183.182.143,Dynadot Inc (IANA 472),2026-09-18,A5.SHARE-DNS.COM / B5.SHARE-DNS.NET,already in sister_domains.csv
+visavcr.cc,1,Visa,CR (inferred),94.183.182.143,94.183.182.143,Dynadot Inc (IANA 472),2026-09-21,A5.SHARE-DNS.COM / B5.SHARE-DNS.NET,already in sister_domains.csv
+visaocr.cc,1,Visa,CR (inferred),94.183.182.143,94.183.182.143,Dynadot Inc (IANA 472),2026-09-24,A3.SHARE-DNS.COM / B3.SHARE-DNS.NET,already in sister_domains.csv
+visaicr.cc,1,Visa,CR (inferred),94.183.182.143,94.183.182.143,Dynadot Inc (IANA 472),2026-09-27,A5.SHARE-DNS.COM / B5.SHARE-DNS.NET,already in sister_domains.csv
+visasvx.cc,1,Visa (Spanish 'Consulta tus Puntos' page),CR (inferred),94.183.182.143,94.183.182.143,Dynadot Inc (IANA 472),2026-10-14,A9.SHARE-DNS.COM / B9.SHARE-DNS.NET,already in sister_domains.csv
+visaicr.com,1,Visa,CR (inferred),94.183.182.143,94.183.182.143,GMO Internet Group (Onamae.com),2026-10-19,A3.SHARE-DNS.COM / B3.SHARE-DNS.NET,already in sister_domains.csv
+bpopulaocr.com,1,Banco Popular (Costa Rica),CR,94.183.182.143,94.183.182.143,Realtime Register B.V.,2026-10-26,A3.SHARE-DNS.COM / B3.SHARE-DNS.NET,already in sister_domains.csv
+apple-gt.com,1,Apple ID ('Manage Your Apple Account'),GT (inferred),94.183.182.143,NXDOMAIN,CV. Rumahweb Indonesia,2026-11-05,A7.SHARE-DNS.COM / B7.SHARE-DNS.NET,already in sister_domains.csv
+visaorcr.com,1,Visa,CR (inferred),94.183.182.143,94.183.182.143,CV. Rumahweb Indonesia,2026-11-05,A1.SHARE-DNS.COM / B1.SHARE-DNS.NET,already in sister_domains.csv
+visabcr.com,1,Visa,CR (inferred),94.183.182.143,94.183.182.143,GMO Internet Group (Onamae.com),2026-11-16,A9.SHARE-DNS.COM / B9.SHARE-DNS.NET,already in sister_domains.csv
+visadcr.com,1,Visa,CR (inferred),94.183.182.143,94.183.182.143,GMO Internet Group (Onamae.com),2026-11-29,A8.SHARE-DNS.COM / B8.SHARE-DNS.NET,already in sister_domains.csv
+visaucr.cc,1,Visa,CR (inferred),94.183.182.143,94.183.182.143,Gname.com Pte. Ltd. (IANA 1923),2026-12-01,A2.SHARE-DNS.COM / B2.SHARE-DNS.NET,already in sister_domains.csv
+tigosv.cc,1,Tigo,SV,94.183.182.143,94.183.182.143,Dynadot,2026-10-09,share-dns A5/B5,OTX pDNS 2026-11-29; cert re-issued 2026-10-19 15:04 in the same 6-minute batch as the Visa .cc domains
+bpopularcr.com,1,Banco Popular,CR,94.183.182.143,no A record,GMO (Onamae),2026-10-21,share-dns,OTX pDNS 2026-10-24 to 2026-11-27
+bpopularicr.com,1,Banco Popular,CR,94.183.182.143,no A record,GMO (Onamae),2026-10-22,share-dns,OTX pDNS 2026-10-23
+visarcr.com,1,Visa,CR,94.183.182.143,NXDOMAIN (clientHold),Rumahweb,2026-11-02,share-dns A11/B11,OTX pDNS 2026-11-03
+visacsi.cc,1,Visa,CR,43.164.197.64,43.164.197.64,Dynadot,2026-09-17,share-dns A3/B3,OTX pDNS with visacsv.cc from 2026-09-19; LE certs 17-18 Sep
+visaciro.gu.cc,1,Visa,CR,43.164.197.64,43.164.197.64,(gu.cc sub-domain service),,share-dns,OTX pDNS with visacsv.cc from 2026-09-19
+cvsgo.it.com,1,unclear,,43.164.197.64,NXDOMAIN,(it.com sub-domain service),,,OTX pDNS 2026-09-19 next to visacsv.cc
+visasslcr.cc,1,Visa,CR,43.172.64.235,43.172.64.235,Gname,2026-09-07,share-dns A11/B11,Earliest domain found; LE cert 2026-09-07
+visacrl.cc,1,Visa,CR,43.172.64.235,43.172.64.235,Gname,2026-09-09,share-dns A8/B8,OTX pDNS 2026-10-13
+visalcrl.cc,1,Visa,CR,43.172.64.235,43.172.64.235,Gname,2026-09-17,share-dns A5/B5,urlscan 2026-11-16
+visalcri.cc,1,Visa,CR,43.172.64.235,43.172.64.235,Gname,2026-09-20,share-dns A11/B11,urlscan 2026-11-16
+visalcril.cc,1,Visa,CR,43.172.64.235,43.172.64.235,Gname,2026-09-22,share-dns A4/B4,OTX + urlscan
+visaooil.cc,1,Visa,CR,43.172.64.235,43.172.64.235,Gname,2026-09-24,share-dns A11/B11,OTX pDNS 2026-10-13
+visaxcr.cc,1,Visa,CR,43.172.64.235,43.172.64.235,Dynadot,2026-09-27,share-dns A12/B12,OTX + urlscan
+bpclrii.cc,1,probably Banco Popular,CR,43.172.64.235,43.172.64.235,Gname,2026-10-06,share-dns A1/B1,urlscan 2026-11-03
+visaciri.help,1,Visa,CR,43.172.64.235,43.172.64.235,,,share-dns,OTX pDNS 2026-11-10
+coopiom.help,1,"unclear (""coop"": a cooperative?)",CR?,43.172.64.235,43.172.64.235,,,share-dns,OTX pDNS 2026-11-11
+visaccr.com,2,Visa,CR,Cloudflare,NXDOMAIN (clientHold),NameSilo,2026-11-10,CF candy/hal,ln.run/suGz7 and ln.run/dQH9p; same Spanish Visa page title as visasvx.cc; JIEYOUTEMPLATE seen
+visaaicr.help,2,Visa / Mastercard points,CR,Cloudflare,Cloudflare,,,CF dara/elliot,"ln.run/LlyCO; Visa title then ""Mastercard: Redeem Points"""
+visacrll.help,2,Visa,CR,Cloudflare,Cloudflare,,,CF dara/elliot (same account as visaaicr.help),urlscan 2026-11-29
+visavcr.com,2,Visa,CR,Cloudflare,Cloudflare,GMO (Onamae),2026-11-12,CF jill/jihoon,ln.run/VIKuv; 403 to scanners
+visancr.com,2,Visa,CR,Cloudflare,NXDOMAIN (clientHold),NameSilo,2026-11-08,CF melina/yoxall,"403 to scanners, Visa-CR naming"
+clarocr.top,2,Claro,CR,Cloudflare,Cloudflare,,,CF candy/hal (same account as visaccr.com),"JIEYOUTEMPLATE seen; ""Inicia sesión en Claro"""
+clarosv.cc,3,Claro,SV,43.164.196.19,43.164.196.19,Dominet (HK),2026-11-11,ns7/ns8.alidns.com,JIEYOUTEMPLATE seen
+movistarsv.cc,3,Movistar,SV,43.164.196.19,43.164.196.19,Dominet (HK),2026-11-11,ns7/ns8.alidns.com,JIEYOUTEMPLATE seen
+tigoosa.cc,3,Tigo,SV?,43.164.196.19,43.164.196.19,Dominet (HK),2026-11-11,ns7/ns8.alidns.com,OTX
+tigocsv.cc,3,Tigo,SV,43.164.196.19,43.164.196.19,Dominet (HK),2026-11-12,ns7/ns8.alidns.com,kit decoy 'Studio Works'
+tigonsv.cc,3,Tigo,SV,43.164.196.19,43.164.196.19,Dominet (HK),2026-11-12,ns7/ns8.alidns.com,urlscan 403
+clarossv.cc,3,Claro,SV,43.164.196.19,43.164.196.19,Dominet (HK),2026-11-13,ns7/ns8.alidns.com,urlscan 403
+tigozsv.cc,3,Tigo,SV,43.164.196.19,43.164.196.19,Dominet (HK),2026-11-14,ns7/ns8.alidns.com,kit decoy 'Modern Living'
+tigosvr.cc,3,Tigo,SV,43.164.196.19,43.164.196.19,Dominet (HK),2026-11-17,ns7/ns8.alidns.com,OTX
+tigosvr.top,3,Tigo,SV,43.164.196.19,43.164.196.19,,,ns7/ns8.alidns.com,urlscan 403
+tigonsv.top,3,Tigo,SV,43.164.196.19,43.164.196.19,,,ns7/ns8.alidns.com,OTX
+tigoisv.top,3,Tigo,SV,43.164.196.19,43.164.196.19,,,ns7/ns8.alidns.com,OTX
+tigocsv.top,3,Tigo,SV,43.164.196.19,43.164.196.19,,,ns7/ns8.alidns.com,OTX
+tigossv.top,3,Tigo,SV,43.164.196.19,43.164.196.19,,,ns7/ns8.alidns.com,OTX
+clarossv.top,3,Claro,SV,43.164.196.19,43.164.196.19,,,ns7/ns8.alidns.com,OTX
+claroisv.top,3,Claro,SV,43.164.196.19,43.164.196.19,,,ns7/ns8.alidns.com,OTX
+clarosvr.top,3,Claro,SV,43.164.196.19,43.164.196.19,,,ns7/ns8.alidns.com,OTX
+vodafoner.top,3,Vodafone (points),?,43.164.196.19,43.164.196.19,,,ns7/ns8.alidns.com,JIEYOUTEMPLATE seen 2026-12-02
+magticomge.top,3,Magticom,GE,43.164.196.19,43.164.196.19,,,ns7/ns8.alidns.com,OTX 2026-12-03
+one-hu.top,3,One,HU,43.164.196.19,43.164.196.19,,,ns7/ns8.alidns.com,OTX 2026-12-03
+latvijai-lv.cc,3,Latvia gov services,LV,43.164.196.19,43.164.196.19,Dominet (HK),,ns7/ns8.alidns.com,JIEYOUTEMPLATE seen
+movistarvi.cc,3,Movistar,?,47.79.122.127,47.79.122.127,Dominet (HK),2026-09-15,ns7/ns8.alidns.com,kit decoy 'Studio Works'
+bncrin.cc,3,Banco Nacional,CR,47.79.122.127,47.79.122.127,Dominet (HK),2026-10-31,ns7/ns8.alidns.com,"JIEYOUTEMPLATE seen; login, address check, 'payment collection account'"
+correosncr.cc,3,Correos de Costa Rica,CR,47.79.122.127,47.79.122.127,Dominet (HK),2026-10-31,ns7/ns8.alidns.com,JIEYOUTEMPLATE seen; parcel tracking
+kolbicr.cc,3,kölbi (ICE),CR,47.79.122.127,47.79.122.127,Dominet (HK),2026-11-02,ns7/ns8.alidns.com,JIEYOUTEMPLATE seen; points balance
+bncric.top,3,Banco Nacional,CR,47.79.122.127,47.79.122.127,,,ns7/ns8.alidns.com,OTX 2026-11-01
+akiclub.cc,3,Akí club,EC?,47.79.122.127,47.79.122.127,Dominet (HK),,ns7/ns8.alidns.com,OTX 2026-12-01
+cperson.cc,3,Personal,AR,47.79.122.127,47.79.122.127,Dominet (HK),,ns7/ns8.alidns.com,OTX
+personnal.eu.cc,3,Personal,AR,47.79.122.127,47.79.122.127,,,ns7/ns8.alidns.com,OTX; NS namemart
+correoagentinr.cc,3,Correo Argentino,AR,47.79.122.127,47.79.122.127,Dominet (HK),,ns7/ns8.alidns.com,OTX
+personalio.cc,3,Personal,AR,47.79.122.127,47.79.122.127,Dominet (HK),,ns7/ns8.alidns.com,OTX
+bncrfi.help,3,Banco Nacional,CR,Cloudflare,NXDOMAIN,,,,"JIEYOUTEMPLATE seen; points, 'Recibir pago'"
+bncrfi.shop,3,Banco Nacional,CR,Cloudflare,NXDOMAIN,,,,JIEYOUTEMPLATE seen
+fpuntos.work,3,Fpuntos (points),CR,Cloudflare,NXDOMAIN,,,,JIEYOUTEMPLATE seen
+fpuntos.help,3,Fpuntos (points),CR,Cloudflare,NXDOMAIN,,,,JIEYOUTEMPLATE seen
+bncr-foi.sbs,3,Banco Nacional,CR,Cloudflare,Cloudflare,,,CF apollo/collins,"name only, kit not confirmed"
+bncr-fii.top,3,Banco Nacional,CR,Cloudflare,Cloudflare,,,CF jillian/rocky,name only
+bncrintegral.com,3,Banco Nacional,CR,Cloudflare,Cloudflare,,,CF jillian/rocky,name only
+bncrfios.top,3,Banco Nacional,CR,Cloudflare,Cloudflare,,,CF denver/liz,name only
+tigoliu.eu.cc,3,Tigo,?,142.86.99.98,142.86.99.98,(eu.cc sub-domain service),,share-dns,same server as DHL/GLS eu.cc lures
+tigogayu.eu.cc,3,Tigo,?,142.86.99.98,142.86.99.98,(eu.cc sub-domain service),,share-dns,same server as DHL/GLS eu.cc lures
+tigoclub.icu,3,Tigo,?,43.156.233.82,43.156.233.82,,,namemart,"'Verify you are human' page, Tencent"

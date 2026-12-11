@@ -1,0 +1,18 @@
+# Certificate for govma.cc (from Certificate Transparency via Cert Spotter, retrieved 2026-12-03)
+subject=CN = govma.cc
+issuer=C = US, O = Let's Encrypt, CN = YE1
+serial=06376CE940D37FB87B140BCABA8D233A13CD
+notBefore=Nov 26 13:57:19 2026 GMT
+notAfter=Feb 24 13:57:18 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:govma.cc
+ASN1 OID: prime256v1
+NIST CURVE: P-256
+Public Key Algorithm: id-ecPublicKey
+Signature Algorithm: ecdsa-with-SHA384
+Signature Algorithm: ecdsa-with-SHA384
+SHA256 Fingerprint=DA:FA:4C:0D:09:1D:35:FE:0E:8D:E3:B4:87:6B:7D:F5:60:6A:CB:A7:21:8F:69:D6:04:50:9D:92:F1:AF:6A:95
+SHA1 Fingerprint=A7:17:CE:5C:EB:71:C8:82:3C:34:67:8A:D6:1F:74:49:BC:88:AA:1D
+SPKI SHA256=99f9b4e9ea97f5e0465c089112860092d4d75615a2e400a98616ecabb5646414
+SCT timestamp: Nov 26 14:55:49.352 2026 GMT
+SCT timestamp: Nov 26 14:55:49.738 2026 GMT

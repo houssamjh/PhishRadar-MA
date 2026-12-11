@@ -1,0 +1,38 @@
+# Caido record 5688 | 2026-11-27T15:01:08.648Z | GET /api/crypto/key -> 200
+# Source: analyst proxy capture, 2026-11-27. Header values as sent/received.
+
+GET /api/crypto/key?customerId=u_k4xeaaoozimwz3zbuo HTTP/1.1
+Host: govma.cc
+Connection: keep-alive
+sec-ch-ua-platform: "Android"
+User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; Nexus 4 Build/KOT49H) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/34.0.1847.114 Mobile Safari/537.36
+sec-ch-ua: "Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"
+sec-ch-ua-mobile: ?1
+Accept: */*
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://govma.cc/
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7
+
+
+
+###### RESPONSE ######
+HTTP/1.1 200 OK
+Server: nginx
+Date: Fri, 27 Nov 2026 15:01:08 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 539
+Connection: keep-alive
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization, X-Shopify-Session
+Access-Control-Allow-Methods: GET, OPTIONS, POST, PUT, DELETE
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Referrer-Policy: strict-origin-when-cross-origin
+
+{"code":0,"message":"OK","data":{"publicKey":"-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAprEzf8S1BXmXOoemdHny\njexGmFApezRC188BNHMIZCNT5fZtm+l5dYjetxmGLcJmCM0/7SkArmKmgPeEOMBy\nxl5M+CE30yOeXZnyu8kGXSl6T+6b5mrGBeoouVUd/4Ryw/h3lKQTrbKgXyp90td3\nP6zAfPhx7D1qpa7gUv/lvdm5oVO17i4OP7JLaTFYiBHD9SCoIR0crAaWsYad+Hcb\nTMaSWdwXBFSgpRcmMvXJAIMZ/KDQkTMIdTfvi4e0E/5k1WGVaoPr/6Gk2VVi9FkR\nT3lU7XStSYV746PoH/t9ppQ0GUM9TdAuH2NeBS8YAm2Sa4DHikMzrnEGbOeW8jBJ\nCQIDAQAB\n-----END PUBLIC KEY-----\n"},"originUrl":"/api/crypto/key"}

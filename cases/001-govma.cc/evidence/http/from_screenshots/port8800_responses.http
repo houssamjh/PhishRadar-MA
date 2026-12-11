@@ -1,0 +1,17 @@
+# Transcribed from figures fig12a-c (curl against the back-office API on TCP/8800), 2026-11-27 13:56-14:22 UTC
+
+GET / HTTP/1.1  (Host: govma.cc:8800)
+-> HTTP/1.1 404 Not Found
+   Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization, X-Shopify-Session
+   Access-Control-Allow-Methods: GET, OPTIONS, POST, PUT, DELETE
+   Access-Control-Allow-Origin: *
+   Content-Type: application/json; charset=utf-8
+   {"code":404,"message":"Not Found"}
+
+GET /user/detail HTTP/1.1
+-> HTTP/1.1 200 OK
+   {"code":10002,"message":"请求未携带token，无权限访问","error":"error some","originUrl":"/user/detail"}
+   (message = "request carries no token, no permission to access")
+
+POST /user/detail, PUT /user/detail -> {"code":405,"message":"Method Not Allowed"}
+DELETE /user/detail -> code 10002 (same token error)

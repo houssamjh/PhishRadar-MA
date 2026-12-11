@@ -1,0 +1,32 @@
+# Caido record 3 | 2026-12-02T19:39:38.150Z | GET /ws/user -> 101
+# Source: analyst proxy capture, 2026-12-02. Header values as sent/received.
+
+GET /ws/user?nonce=<32-hex nonce>&userId=u_pvbo5bnrzfmx6j563h&domain=govma.cc HTTP/1.1
+Host: govma.cc
+Connection: Upgrade
+Pragma: no-cache
+Cache-Control: no-cache
+User-Agent: Mozilla/5.0 (Linux; Android 14; Pixel 9 Pro) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+Upgrade: websocket
+Origin: https://govma.cc
+Sec-WebSocket-Version: 13
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7
+Sec-WebSocket-Key: Crnh5PkWFyBEcPaw6J/IEg==
+
+
+
+###### RESPONSE ######
+HTTP/1.1 101 Switching Protocols
+Server: nginx
+Date: Wed, 02 Dec 2026 19:39:38 GMT
+Connection: upgrade
+Upgrade: websocket
+Sec-WebSocket-Accept: lhKp3bbSY2vLOt4Np3KJhIYrMiY=
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Referrer-Policy: strict-origin-when-cross-origin
+
+(empty body)

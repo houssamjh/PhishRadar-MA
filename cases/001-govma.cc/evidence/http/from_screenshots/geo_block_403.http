@@ -1,0 +1,15 @@
+# Transcribed from figure fig03 (curl from Morocco, default UA) and fig02 (browser via a VPN exit in Paris), 2026-11-27
+GET / HTTP/1.1
+Host: govma.cc
+User-Agent: curl/8.21.0
+
+###### RESPONSE ######
+HTTP/1.1 403 Forbidden
+
+<html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+<hr><center>Service not available in your region</center>
+</body>
+</html>

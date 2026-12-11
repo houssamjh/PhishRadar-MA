@@ -1,0 +1,39 @@
+# Caido record 48 | 2026-12-02T19:42:49.344Z | GET /api/customer/com-pending -> 200
+# Source: analyst proxy capture, 2026-12-02. Header values as sent/received.
+
+GET /api/customer/com-pending?customerId=u_pvbo5bnrzfmx6j563h HTTP/1.1
+Host: govma.cc
+Connection: keep-alive
+sec-ch-ua-platform: "Android"
+User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; Nexus 4 Build/KOT49H) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/34.0.1847.114 Mobile Safari/537.36
+sec-ch-ua: "Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"
+Content-Type: application/json
+sec-ch-ua-mobile: ?1
+Accept: */*
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://govma.cc/Payment-sf5s6df
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7
+
+
+
+###### RESPONSE ######
+HTTP/1.1 200 OK
+Server: nginx
+Date: Wed, 02 Dec 2026 19:42:49 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 65
+Connection: keep-alive
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization, X-Shopify-Session
+Access-Control-Allow-Methods: GET, OPTIONS, POST, PUT, DELETE
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Referrer-Policy: strict-origin-when-cross-origin
+
+{"code":0,"message":"OK","originUrl":"/api/customer/com-pending"}

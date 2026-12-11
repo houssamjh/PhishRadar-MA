@@ -1,0 +1,10 @@
+{
+  "query": "43.164.197.64",
+  "source": "rdap.apnic.net/ip/43.164.197.64 (2026-12-03)",
+  "range": "43.164.192.0 - 43.164.255.255",
+  "netname": "ACEVILLEPTELTD-SG",
+  "country": "BR",
+  "remarks": "16 COLLYER QUAY",
+  "admin_tech": "APA7-AP (ACEVILLE PTELTD administrator)",
+  "abuse": "IRT-ACEVILLEPTELTD-SG"
+}

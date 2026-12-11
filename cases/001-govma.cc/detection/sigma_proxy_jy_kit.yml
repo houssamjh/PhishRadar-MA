@@ -1,0 +1,73 @@
+title: JY (Jieyou) smishing kit, govma.cc cluster - proxy access
+id: 5d0f3c1e-8f3b-4c55-9b7c-0b9c2a7c6e11
+status: experimental
+description: Web proxy hits on the JY / Jieyou smishing kit paths or on the govma.cc cluster domains and servers (TLP:CLEAR).
+references:
+    - https://github.com/houssamjh/PhishRadar-MA
+author: Yassir Sbai Fahim, Houssam Jihaz (PhishRadar-MA)
+date: 2026-12-03
+modified: 2026-12-06
+logsource:
+    category: proxy
+detection:
+    sel_path:
+        c-uri|contains:
+            - '/templates/JIEYOUTEMPLATE-'
+            - '/api/customer/com-pending?customerId=u_'
+            - '/api/crypto/key?customerId=u_'
+            - '/api/ws/reconnect-nonce?tpl=JIEYOUTEMPLATE-'
+    sel_ws:
+        c-uri|contains|all:
+            - '/ws/user?nonce='
+            - '&userId=u_'
+    sel_host:
+        cs-host|endswith:
+            - 'apple-gt.com'
+            - 'bpclrii.cc'
+            - 'bpopulaocr.com'
+            - 'bpopularcr.com'
+            - 'bpopularicr.com'
+            - 'clarocr.top'
+            - 'coopiom.help'
+            - 'cvsgo.it.com'
+            - 'govma.cc'
+            - 'tigosv.cc'
+            - 'visaaicr.help'
+            - 'visabcr.com'
+            - 'visaccr.com'
+            - 'visaciri.help'
+            - 'visaciro.gu.cc'
+            - 'visacrl.cc'
+            - 'visacrll.help'
+            - 'visacsi.cc'
+            - 'visacsv.cc'
+            - 'visadcr.com'
+            - 'visaicr.cc'
+            - 'visaicr.com'
+            - 'visalcri.cc'
+            - 'visalcril.cc'
+            - 'visalcrl.cc'
+            - 'visancr.com'
+            - 'visaocr.cc'
+            - 'visaooil.cc'
+            - 'visaorcr.com'
+            - 'visarcr.com'
+            - 'visasslcr.cc'
+            - 'visasvc.cc'
+            - 'visasvx.cc'
+            - 'visaucr.cc'
+            - 'visavcr.cc'
+            - 'visavcr.com'
+            - 'visaxcr.cc'
+    sel_ip:
+        dst_ip:
+            - '94.183.182.143'
+            - '43.164.197.64'
+            - '43.172.64.235'
+    condition: 1 of sel_*
+falsepositives:
+    - Analysts browsing the sites on purpose
+level: high
+tags:
+    - attack.initial-access
+    - attack.t1566.002

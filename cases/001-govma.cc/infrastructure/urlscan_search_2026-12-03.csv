@@ -1,0 +1,25 @@
+scan_time_utc,domain,ip,http_status,title,page_url,submitted_url,asn,geo,tls_issuer,tls_valid_from,urlscan_uuid
+2026-11-05T18:43:58Z,visaicr.com,94.183.182.143,403,403 Forbidden,https://visaicr.com/,https://ln.run/xxXEI,AS56971,US,YE1,2026-10-19T15:10:49Z,01a1ad06-475a-76d8-9911-e3bb48fe7336
+2026-11-05T20:02:55Z,visaicr.cc,94.183.182.143,403,403 Forbidden,https://visaicr.cc/,http://visaicr.cc/,AS56971,US,YE2,2026-10-19T15:08:28Z,01a1ad4e-8d96-71bf-b9fd-409e42e4b489
+2026-11-06T10:06:57Z,apple-gt.com,94.183.182.143,200,Manage Your Apple Account,https://apple-gt.com/,https://apple-gt.com/,AS56971,US,YE2,2026-11-05T17:30:04Z,01a1b053-2466-7151-b00b-6f7a75ca4b1d
+2026-11-07T03:42:46Z,visaorcr.com,94.183.182.143,403,403 Forbidden,https://visaorcr.com/,https://ln.run/u3bst,AS56971,US,YE1,2026-11-05T19:04:07Z,01a1b419-ec3d-77e5-858e-d06bc082b8db
+2026-11-10T05:03:16Z,visasvx.cc,94.183.182.143,200,"Visa, un líder confiable en pagos digitales | Visa",https://visasvx.cc/,https://visasvx.cc/,AS56971,US,YE1,2026-10-19T15:04:35Z,01a1c3d6-a71e-74f9-a727-917fd3dea2d9
+2026-11-18T22:00:11Z,visabcr.com,94.183.182.143,403,403 Forbidden,https://visabcr.com/,http://visabcr.com/,AS56971,US,YE1,2026-11-16T15:27:49Z,01a1f0ac-9751-74eb-8534-cda04e535350
+2026-11-20T14:49:04Z,visabcr.com,94.183.182.143,403,403 Forbidden,https://visabcr.com/,https://ln.run/laYgj,AS56971,US,YE1,2026-11-16T15:27:49Z,01a1f96e-7f5f-7513-b801-6b2442b2f466
+2026-11-20T14:53:27Z,visabcr.com,94.183.182.143,403,403 Forbidden,https://visabcr.com/,http://visabcr.com/,AS56971,US,YE1,2026-11-16T15:27:49Z,01a1f972-a137-7308-8139-554df1c475f4
+2026-11-20T16:14:26Z,visabcr.com,94.183.182.143,403,403 Forbidden,https://visabcr.com/,http://visabcr.com/,AS56971,US,YE1,2026-11-16T15:27:49Z,01a1f9bc-c06b-76ed-9a06-11376f9bfee8
+2026-11-26T00:19:18Z,visasvx.cc,94.183.182.143,403,403 Forbidden,https://visasvx.cc/,https://visasvx.cc/,AS56971,US,YE1,2026-10-19T15:04:35Z,01a21538-7981-77a0-9160-d701c8bbde8a
+2026-11-27T15:13:05Z,govma.cc,94.183.182.143,403,403 Forbidden,https://govma.cc/,http://govma.cc/,AS56971,US,YE1,2026-11-26T13:57:19Z,01a21d90-f8bd-74ce-a731-25921a0ae6ac
+2026-11-27T15:28:14Z,govma.cc,94.183.182.143,403,403 Forbidden,https://govma.cc/,https://govma.cc/,AS56971,US,YE1,2026-11-26T13:57:19Z,01a21d9e-ee16-7148-8807-642c1c7632b1
+2026-12-01T23:11:13Z,visaucr.cc,94.183.182.143,403,403 Forbidden,https://visaucr.cc/,https://ln.run/ixxzz,AS56971,US,YE1,2026-12-01T17:34:30Z,01a233e0-42cd-715d-87a5-f788ba06efc6
+2026-12-01T23:12:32Z,visaucr.cc,94.183.182.143,403,403 Forbidden,https://visaucr.cc/,https://visaucr.cc/,AS56971,US,YE1,2026-12-01T17:34:30Z,01a233e1-8284-747c-ba52-acf20e67ee74
+2026-12-01T23:14:17Z,visaucr.cc,94.183.182.143,403,403 Forbidden,https://visaucr.cc/,https://visaucr.cc/,AS56971,US,YE1,2026-12-01T17:34:30Z,01a233e3-1d59-75b5-b478-11ac53610ea6
+2026-12-01T23:14:53Z,visaucr.cc,94.183.182.143,403,403 Forbidden,https://visaucr.cc/,https://visaucr.cc/,AS56971,US,YE1,2026-12-01T17:34:30Z,01a233e3-a83a-776b-ba4b-4584a99a4031
+2026-12-01T23:15:59Z,visaucr.cc,94.183.182.143,403,403 Forbidden,https://visaucr.cc/,https://visaucr.cc/,AS56971,US,YE1,2026-12-01T17:34:30Z,01a233e4-a865-716f-abc8-c259d52b7d8a
+2026-12-01T23:24:38Z,visaucr.cc,94.183.182.143,403,403 Forbidden,https://visaucr.cc/Receive,https://visaucr.cc/Receive,AS56971,US,YE1,2026-12-01T17:34:30Z,01a233ec-9245-727a-abef-b35b31af95f8
+2026-12-01T23:24:38Z,visadcr.com,94.183.182.143,403,403 Forbidden,https://visadcr.com/Receive,https://visadcr.com/Receive,AS56971,US,YE2,2026-11-29T16:21:22Z,01a233ec-9446-70ac-b1dc-bd3e85d275b5
+2026-12-01T23:24:39Z,visavcr.cc,94.183.182.143,403,403 Forbidden,https://visavcr.cc/Receive,https://visavcr.cc/Receive,AS56971,US,YE2,2026-10-19T15:08:11Z,01a233ec-968f-75cb-82b7-e3205d20d9ed
+2026-12-01T23:24:39Z,visaicr.cc,94.183.182.143,403,403 Forbidden,https://visaicr.cc/Receive,https://visaicr.cc/Receive,AS56971,US,YE2,2026-10-19T15:08:28Z,01a233ec-966b-7482-8419-2d9bababa4c2
+2026-12-01T23:24:39Z,visasvc.cc,94.183.182.143,403,403 Forbidden,https://visasvc.cc/Receive,https://visasvc.cc/Receive,AS56971,US,YE1,2026-10-19T15:08:01Z,01a233ec-986d-722f-9295-a294498a19ff
+2026-12-01T23:24:40Z,visaocr.cc,94.183.182.143,403,403 Forbidden,https://visaocr.cc/Receive,https://visaocr.cc/Receive,AS56971,US,YE2,2026-10-19T15:08:21Z,01a233ec-9bc4-77e7-9e36-4ee61b7d91ac
+2026-12-01T23:46:21Z,visaucr.cc,94.183.182.143,403,403 Forbidden,https://visaucr.cc/,https://ln.run/ixxzz,AS56971,US,YE1,2026-12-01T17:34:30Z,01a23400-6f5a-77fa-9a71-15d5fccec541

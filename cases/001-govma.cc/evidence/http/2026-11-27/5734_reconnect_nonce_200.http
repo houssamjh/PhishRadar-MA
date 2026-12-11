@@ -1,0 +1,38 @@
+# Caido record 5734 | 2026-11-27T15:26:03.614Z | GET /api/ws/reconnect-nonce -> 200
+# Source: analyst proxy capture, 2026-11-27. Header values as sent/received.
+
+GET /api/ws/reconnect-nonce?tpl=JIEYOUTEMPLATE-20261124215436-7C28&domain=govma.cc HTTP/1.1
+Host: govma.cc
+Connection: keep-alive
+sec-ch-ua-platform: "Android"
+User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; Nexus 4 Build/KOT49H) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/34.0.1847.114 Mobile Safari/537.36
+sec-ch-ua: "Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"
+sec-ch-ua-mobile: ?1
+Accept: */*
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://govma.cc/
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7
+
+
+
+###### RESPONSE ######
+HTTP/1.1 200 OK
+Server: nginx
+Date: Fri, 27 Nov 2026 15:26:03 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 115
+Connection: keep-alive
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization, X-Shopify-Session
+Access-Control-Allow-Methods: GET, OPTIONS, POST, PUT, DELETE
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Referrer-Policy: strict-origin-when-cross-origin
+
+{"code":0,"message":"OK","data":{"nonce":"e5f794501da9589309762925d0ba637c"},"originUrl":"/api/ws/reconnect-nonce"}

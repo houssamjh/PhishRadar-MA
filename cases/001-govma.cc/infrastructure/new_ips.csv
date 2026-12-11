@@ -1,0 +1,5 @@
+ip,owner,tier,what it hosts
+43.172.64.235,"Tencent Cloud (ACEVILLE PTE LTD, SG)",1,"10 Visa/Banco Popular CR domains, share-dns"
+43.164.196.19,"Tencent Cloud (ACEVILLE PTE LTD, BR)",3,"El Salvador Tigo/Claro/Movistar + others, Alibaba DNS"
+47.79.122.127,Alibaba Cloud (AS45102),3,"Costa Rica BNCR/Correos/kölbi, Argentina Personal/Correo Argentino"
+142.86.99.98,Tencent Cloud,3,"Tigo, DHL, GLS on eu.cc sub-domains"

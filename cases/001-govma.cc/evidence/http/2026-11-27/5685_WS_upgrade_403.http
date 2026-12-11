@@ -1,0 +1,35 @@
+# Caido record 5685 | 2026-11-27T15:01:00.758Z | GET /ws/user -> 403
+# Source: analyst proxy capture, 2026-11-27. Header values as sent/received.
+
+GET /ws/user?nonce=<32-hex nonce>&userId=u_k4xeaaoozimwz3zbuo&domain=govma.cc HTTP/1.1
+Host: govma.cc
+Connection: Upgrade
+Pragma: no-cache
+Cache-Control: no-cache
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36
+Upgrade: websocket
+Origin: https://govma.cc
+Sec-WebSocket-Version: 13
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7
+Sec-WebSocket-Key: FT+wnwav2fBbo0y/o5IGVw==
+
+
+
+###### RESPONSE ######
+HTTP/1.1 403 Forbidden
+Server: nginx
+Date: Fri, 27 Nov 2026 15:01:00 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 30
+Connection: keep-alive
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization, X-Shopify-Session
+Access-Control-Allow-Methods: GET, OPTIONS, POST, PUT, DELETE
+Access-Control-Allow-Origin: *
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Referrer-Policy: strict-origin-when-cross-origin
+
+{"error":"device not allowed"}

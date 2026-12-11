@@ -1,0 +1,46 @@
+# Caido record 32 | 2026-12-02T19:40:42.252Z | POST /api/customer/submit -> 200
+# Source: analyst proxy capture, 2026-12-02. Header values as sent/received.
+
+POST /api/customer/submit HTTP/1.1
+Host: govma.cc
+Connection: keep-alive
+Content-Length: 748
+sec-ch-ua-platform: "Android"
+User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; Nexus 4 Build/KOT49H) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/34.0.1847.114 Mobile Safari/537.36
+sec-ch-ua: "Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"
+Content-Type: application/json
+sec-ch-ua-mobile: ?1
+Accept: */*
+Origin: https://govma.cc
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://govma.cc/
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7
+
+{
+ "customerId": "u_pvbo5bnrzfmx6j563h",
+ "key": "AzgsbE0/kLiespKEs1yyl+r1qfJ57WZJVGXgbGaZ+SA3Anxj...(+296 base64 chars)",
+ "iv": "jsNGJsDfdH8nl1Kl",
+ "data": "GRopTNsrSoup1w8ZE5+3nn4WQsVR7+eaNmTvRJtvnD4HQS7B...(+276 base64 chars)"
+}
+
+###### RESPONSE ######
+HTTP/1.1 200 OK
+Server: nginx
+Date: Wed, 02 Dec 2026 19:40:42 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 161
+Connection: keep-alive
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization, X-Shopify-Session
+Access-Control-Allow-Methods: GET, OPTIONS, POST, PUT, DELETE
+Access-Control-Allow-Origin: *
+Vary: Accept-Encoding
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Referrer-Policy: strict-origin-when-cross-origin
+
+{"code":0,"message":"OK","data":{"buttonType":"submit","message":"success","submitId":"0ae86125-9d0c-480e-ace3-30e3d6125a6d"},"originUrl":"/api/customer/submit"}

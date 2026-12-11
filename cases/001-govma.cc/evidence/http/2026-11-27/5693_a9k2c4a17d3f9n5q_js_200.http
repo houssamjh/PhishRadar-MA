@@ -1,0 +1,40 @@
+# Caido record 5693 | 2026-11-27T15:01:08.966Z | GET /templates/JIEYOUTEMPLATE-20261124215436-7C28/assets/js/a9k2c4a17d3f9n5q.js -> 200
+# Source: analyst proxy capture, 2026-11-27. Header values as sent/received.
+
+GET /templates/JIEYOUTEMPLATE-20261124215436-7C28/assets/js/a9k2c4a17d3f9n5q.js HTTP/1.1
+Host: govma.cc
+Connection: keep-alive
+sec-ch-ua-platform: "Android"
+User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; Nexus 4 Build/KOT49H) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/34.0.1847.114 Mobile Safari/537.36
+sec-ch-ua: "Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"
+sec-ch-ua-mobile: ?1
+Accept: */*
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: script
+Referer: https://govma.cc/
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7
+
+
+
+###### RESPONSE ######
+HTTP/1.1 200 OK
+Server: nginx
+Date: Fri, 27 Nov 2026 15:01:08 GMT
+Content-Type: text/javascript; charset=utf-8
+Connection: keep-alive
+Accept-Ranges: bytes
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization, X-Shopify-Session
+Access-Control-Allow-Methods: GET, OPTIONS, POST, PUT, DELETE
+Access-Control-Allow-Origin: *
+Last-Modified: Fri, 27 Nov 2026 00:00:54 GMT
+Vary: Accept-Encoding
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Referrer-Policy: strict-origin-when-cross-origin
+Content-Length: 22725
+
+[body withheld: kit asset, 22725 bytes, SHA-256 735ead419749af0f64ab1cc594c631e0c6e7342fd33c6830faaa660f4005e022]

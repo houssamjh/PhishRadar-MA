@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Slow ideas for a faster world">
+<title>Modern Living — Slow ideas for a faster world</title>
+<style>*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#faf7f2;color:#2d2926}
+body{font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",Roboto,sans-serif;line-height:1.65;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.container{max-width:1180px;margin:0 auto;padding:0 24px}
+.site-header{border-bottom:1px solid #ece6dc;background:#ffffff;position:sticky;top:0;z-index:10}
+.nav-row{display:flex;align-items:center;gap:32px;height:64px}
+.brand{font-size:18px;font-weight:700;letter-spacing:-.01em;color:#2d2926}
+.brand-dot{color:#b06d3a}
+.nav-links{display:flex;gap:24px;flex:1}
+.nav-link{font-size:14px;color:#7a716a;font-weight:500;padding:6px 0;border-bottom:2px solid transparent;transition:.15s}
+.nav-link:hover{color:#2d2926}
+.nav-link.active{color:#2d2926;border-bottom-color:#b06d3a}
+.nav-search{background:transparent;border:1px solid #ece6dc;color:#7a716a;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;cursor:pointer}
+.hero{background:linear-gradient(180deg,#f1e6d4,#faf7f2);padding:64px 0 56px;border-bottom:1px solid #ece6dc}
+.hero-inner{max-width:780px}
+.hero-eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:#b06d3a;font-weight:600}
+.hero-title{font-size:40px;line-height:1.2;font-weight:700;margin:14px 0 18px;letter-spacing:-.02em;color:#2d2926}
+.hero-excerpt{font-size:17px;color:#7a716a;margin-bottom:20px;max-width:680px}
+.hero-meta{display:flex;align-items:center;gap:8px;font-size:13px;color:#7a716a}
+.main-grid{display:grid;grid-template-columns:1fr 320px;gap:48px;padding:48px 24px 64px}
+.section-title{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:#7a716a;font-weight:600;margin-bottom:20px;padding-bottom:14px;border-bottom:1px solid #ece6dc}
+.card{background:#ffffff;border:1px solid #ece6dc;border-radius:12px;overflow:hidden;margin-bottom:24px;transition:.2s}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.card-cover{display:block;width:100%;height:180px}
+.card-body{padding:22px 24px 24px}
+.card-tags{display:flex;gap:6px;margin-bottom:10px;flex-wrap:wrap}
+.tag{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:#b06d3a;background:rgba(0,0,0,.05);padding:3px 8px;border-radius:4px;font-weight:600}
+.card-title{font-size:22px;font-weight:700;line-height:1.3;margin-bottom:10px;letter-spacing:-.01em;color:#2d2926}
+.card-title a:hover{color:#b06d3a}
+.card-excerpt{color:#7a716a;font-size:15px;margin-bottom:14px}
+.card-meta{display:flex;align-items:center;gap:8px;font-size:13px;color:#7a716a}
+.card-author{font-weight:600;color:#2d2926}
+.card-dot{opacity:.4}
+.avatar{flex-shrink:0;border-radius:50%}
+.pagination{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:13px;color:#7a716a}
+.pagination a{font-weight:600}
+.pagination a:hover{color:#b06d3a}
+.sidebar{display:flex;flex-direction:column;gap:24px}
+.side-card{background:#ffffff;border:1px solid #ece6dc;border-radius:12px;padding:22px 22px 20px}
+.side-title{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#7a716a;font-weight:700;margin-bottom:14px}
+.side-text{font-size:14px;color:#7a716a;line-height:1.65}
+.side-cats{list-style:none}
+.side-cats li{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px dashed #ece6dc;font-size:14px;color:#2d2926}
+.side-cats li:last-child{border-bottom:0}
+.side-cats a:hover{color:#b06d3a}
+.cat-count{font-size:11px;color:#7a716a;font-variant-numeric:tabular-nums}
+.side-pop{list-style:none}
+.side-pop li{display:flex;gap:12px;padding:10px 0;font-size:14px;line-height:1.45;color:#2d2926}
+.pop-num{color:#b06d3a;font-weight:700;font-variant-numeric:tabular-nums;flex-shrink:0}
+.side-pop a:hover{color:#b06d3a}
+.news-form{display:flex;gap:6px;margin-top:10px}
+.news-form input{flex:1;border:1px solid #ece6dc;background:#faf7f2;color:#2d2926;padding:8px 10px;border-radius:6px;font-size:13px;font-family:inherit;outline:none}
+.news-form input:focus{border-color:#b06d3a}
+.news-form button{background:#b06d3a;color:#fff;border:0;padding:8px 14px;border-radius:6px;font-size:13px;font-weight:600;cursor:pointer}
+.site-footer{border-top:1px solid #ece6dc;background:#ffffff;padding:48px 0 32px;margin-top:32px}
+.footer-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:32px;align-items:start}
+.footer-brand{font-size:18px;font-weight:700;color:#2d2926}
+.footer-tag{font-size:13px;color:#7a716a;font-weight:400;margin-top:6px}
+.footer-links{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;font-size:14px;color:#7a716a}
+.footer-links a:hover{color:#b06d3a}
+.footer-social{display:flex;gap:14px;justify-content:flex-end;color:#7a716a}
+.footer-social a:hover{color:#b06d3a}
+.footer-copy{margin-top:32px;padding-top:24px;border-top:1px solid #ece6dc;font-size:12px;color:#7a716a;text-align:center}
+@media(max-width:900px){
+.main-grid{grid-template-columns:1fr;gap:32px}
+.nav-links{display:none}
+.hero-title{font-size:30px}
+.footer-row{grid-template-columns:1fr;text-align:center;gap:20px}
+.footer-links,.footer-social{justify-content:center}
+}</style>
+</head>
+<body>
+<header class="site-header"><div class="container nav-row">
+<a href="#" class="brand">Modern Living<span class="brand-dot">.</span></a>
+<nav class="nav-links"><a href="#" class="nav-link active">Latest</a><a href="#" class="nav-link">Wellness</a><a href="#" class="nav-link">Travel</a><a href="#" class="nav-link">Food</a><a href="#" class="nav-link">Home</a><a href="#" class="nav-link">Mindfulness</a></nav>
+<button class="nav-search" aria-label="Search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></button>
+</div></header>
+<section class="hero"><div class="container hero-inner">
+<span class="hero-eyebrow">Featured · Travel · Solo</span>
+<h1 class="hero-title">Three weeks in Lisbon with one carry-on and no plan</h1>
+<p class="hero-excerpt">I booked the flight on a Tuesday and left on a Friday. The result was the calmest trip I have taken in years and a notebook full of small lessons about packing, walking and the strange courage of eating alone in a city you do not know.</p>
+<div class="hero-meta"><svg class="avatar" width="36" height="36" viewBox="0 0 36 36"><circle cx="18" cy="18" r="18" fill="hsl(352,55%,55%)"/><text x="50%" y="50%" dy=".35em" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#fff">N</text></svg><span class="card-author">Noah Beresford</span><span class="card-dot">·</span><span>Nov 22, 2026</span><span class="card-dot">·</span><span>8 min read</span></div>
+</div></section>
+<main class="container main-grid">
+<section class="feed">
+<h2 class="section-title">Latest writing</h2>
+<article class="card">
+<a href="#" class="card-cover" style="background:linear-gradient(135deg,#667eea 0%,#764ba2 100%)" aria-hidden="true"></a>
+<div class="card-body">
+<div class="card-tags"><span class="tag">Cooking</span><span class="tag">Routines</span></div>
+<h3 class="card-title"><a href="#">What I cook on the weeks when I cannot face the kitchen</a></h3>
+<p class="card-excerpt">A six-recipe rotation that lives in my notes app, requires no shopping list and still feels like dinner rather than dinner-shaped fuel. Most of them rely on a tin of beans, half an onion and the will to keep going.</p>
+<div class="card-meta"><svg class="avatar" width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="14" fill="hsl(310,55%,55%)"/><text x="50%" y="50%" dy=".35em" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#fff">E</text></svg><span class="card-author">Eliza Park</span><span class="card-dot">·</span><span>Nov 12, 2026</span><span class="card-dot">·</span><span>6 min read</span></div>
+</div>
+</article><article class="card">
+<a href="#" class="card-cover" style="background:linear-gradient(135deg,#4facfe 0%,#00f2fe 100%)" aria-hidden="true"></a>
+<div class="card-body">
+<div class="card-tags"><span class="tag">Home</span><span class="tag">Reflection</span></div>
+<h3 class="card-title"><a href="#">On rearranging the bookshelf instead of finishing the novel</a></h3>
+<p class="card-excerpt">There is a kind of productive procrastination that looks suspiciously like nesting. I have come to believe it is not a problem to fix but a signal worth listening to. A few thoughts on small acts of care and the rooms that make them possible.</p>
+<div class="card-meta"><svg class="avatar" width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="14" fill="hsl(233,55%,55%)"/><text x="50%" y="50%" dy=".35em" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#fff">S</text></svg><span class="card-author">Sofia Marek</span><span class="card-dot">·</span><span>Oct 14, 2026</span><span class="card-dot">·</span><span>5 min read</span></div>
+</div>
+</article><article class="card">
+<a href="#" class="card-cover" style="background:linear-gradient(135deg,#43e97b 0%,#38f9d7 100%)" aria-hidden="true"></a>
+<div class="card-body">
+<div class="card-tags"><span class="tag">Style</span><span class="tag">Sustainability</span></div>
+<h3 class="card-title"><a href="#">The slow art of building a wardrobe you actually wear</a></h3>
+<p class="card-excerpt">Eight years of buying less and choosing carefully has taught me more about colour, texture and proportion than any styling guide ever did. Here is the long version, with all the mistakes I made on the way.</p>
+<div class="card-meta"><svg class="avatar" width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="14" fill="hsl(78,55%,55%)"/><text x="50%" y="50%" dy=".35em" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#fff">A</text></svg><span class="card-author">Aiko Tanaka</span><span class="card-dot">·</span><span>Oct 5, 2026</span><span class="card-dot">·</span><span>9 min read</span></div>
+</div>
+</article><article class="card">
+<a href="#" class="card-cover" style="background:linear-gradient(135deg,#a8edea 0%,#fed6e3 100%)" aria-hidden="true"></a>
+<div class="card-body">
+<div class="card-tags"><span class="tag">Wellness</span><span class="tag">Outdoors</span></div>
+<h3 class="card-title"><a href="#">Notes from a year of walking instead of running</a></h3>
+<p class="card-excerpt">An old injury made me trade my trainers for boots and I have been quietly recommending it ever since. Walking is the most underrated form of movement, and the city looks different when you give it time to come into focus.</p>
+<div class="card-meta"><svg class="avatar" width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="14" fill="hsl(233,55%,55%)"/><text x="50%" y="50%" dy=".35em" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#fff">S</text></svg><span class="card-author">Sofia Marek</span><span class="card-dot">·</span><span>Oct 16, 2026</span><span class="card-dot">·</span><span>7 min read</span></div>
+</div>
+</article>
+<div class="pagination"><a href="#">&larr; Newer</a><span>Page 1 of 12</span><a href="#">Older &rarr;</a></div>
+</section>
+<aside class="sidebar">
+<div class="side-card">
+<h4 class="side-title">About</h4>
+<p class="side-text">Modern Living is a small editorial project about cooking from a pantry, travelling without an itinerary and making a home that feels like one.</p>
+</div>
+<div class="side-card">
+<h4 class="side-title">Categories</h4>
+<ul class="side-cats"><li><a href="#">Wellness</a><span class="cat-count">14</span></li><li><a href="#">Travel</a><span class="cat-count">12</span></li><li><a href="#">Food</a><span class="cat-count">10</span></li><li><a href="#">Home</a><span class="cat-count">10</span></li><li><a href="#">Mindfulness</a><span class="cat-count">17</span></li></ul>
+</div>
+<div class="side-card">
+<h4 class="side-title">Popular</h4>
+<ol class="side-pop"><li><span class="pop-num">01</span><a href="#">How I learned to enjoy cooking again</a></li><li><span class="pop-num">02</span><a href="#">Twelve months without a smartwatch</a></li><li><span class="pop-num">03</span><a href="#">What a tiny balcony taught me about gardening</a></li><li><span class="pop-num">04</span><a href="#">Letters to my younger self</a></li><li><span class="pop-num">05</span><a href="#">A weekend in Porto on a small budget</a></li></ol>
+</div>
+<div class="side-card">
+<h4 class="side-title">Newsletter</h4>
+<p class="side-text">Occasional dispatches. One link, no tracking.</p>
+<form class="news-form" onsubmit="return false">
+<input type="email" placeholder="you@example.com" aria-label="Email">
+<button type="submit">Subscribe</button>
+</form>
+</div>
+</aside>
+</main>
+<footer class="site-footer"><div class="container footer-row">
+<div class="footer-brand">Modern Living<span class="brand-dot">.</span><div class="footer-tag">Slow ideas for a faster world</div></div>
+<div class="footer-links"><a href="#">About</a><a href="#">Archive</a><a href="#">RSS</a><a href="#">Contact</a><a href="#">Privacy</a></div>
+<div class="footer-social">
+<a href="#" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/></svg></a>
+<a href="#" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.339-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg></a>
+<a href="#" aria-label="RSS"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4 11a9 9 0 0 1 9 9h-2a7 7 0 0 0-7-7v-2zm0-5a14 14 0 0 1 14 14h-2A12 12 0 0 0 4 8V6zm1 12a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg></a>
+</div>
+</div>
+<div class="container footer-copy">&copy; 2026 Modern Living. All rights reserved.</div>
+</footer>
+</body>
+</html>

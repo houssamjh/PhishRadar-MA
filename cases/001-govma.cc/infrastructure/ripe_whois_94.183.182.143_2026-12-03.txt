@@ -1,0 +1,63 @@
+% Source: rest.db.ripe.net/search.txt?query-string=94.183.182.143&flags=no-filtering
+% Retrieved 2026-12-03 ~11:00 UTC (built-in browser). Text copied verbatim.
+
+inetnum:        94.183.182.0 - 94.183.182.255
+netname:        CloudBackbone
+abuse-c:        LA7667-RIPE
+org:            ORG-CGL23-RIPE
+geofeed:        https://as56971.net/geofeed.csv
+country:        US
+admin-c:        LA7667-RIPE
+tech-c:         LA7667-RIPE
+status:         ASSIGNED PA
+remarks:        Gold IP L.L.C-FZ administers the IP address resource only.
+remarks:        Network infrastructure, BGP announcements, hosting and transit are independently operated by the downstream customer.
+mnt-by:         lir-ae-goldip-1-MNT
+mnt-by:         GOLD-MNT
+created:        2025-10-15T12:45:02Z
+last-modified:  2026-11-10T11:06:29Z
+source:         RIPE
+
+organisation:   ORG-CGL23-RIPE
+org-name:       CGI GLOBAL LIMITED
+country:        HK
+reg-nr:         3134342
+org-type:       LIR
+address:        UNIT 2A, 17/F, GLENEALY TOWER NO.1 GLENEALY CENTRAL
+address:        999077
+address:        Hong Kong
+address:        Hong Kong
+phone:          +852 8120 4477
+e-mail:         abuse@cloudbackbone.net
+admin-c:        CA10669-RIPE
+tech-c:         CA10669-RIPE
+abuse-c:        AR68415-RIPE
+mnt-ref:        lir-hk-cgiglobal-1-MNT
+mnt-ref:        interlir-mnt
+mnt-ref:        MNT-NETERRA
+mnt-ref:        GOLD-MNT
+mnt-ref:        MNT-NETART
+mnt-by:         RIPE-NCC-HM-MNT
+mnt-by:         lir-hk-cgiglobal-1-MNT
+created:        2022-05-29T03:12:24Z
+last-modified:  2026-08-18T09:20:35Z
+source:         RIPE
+
+role:           CloudBackbone NOC
+address:        Laevastiku 3r, 10313 Tallinn, Estonia
+e-mail:         noc@cloudbackbone.net
+abuse-mailbox:  abuse@cloudbackbone.net
+nic-hdl:        LA7667-RIPE
+mnt-by:         cloudbackbone_net
+created:        2019-10-08T11:23:05Z
+last-modified:  2022-06-06T09:53:00Z
+source:         RIPE
+
+route:          94.183.182.0/24
+origin:         AS56971
+descr:          CloudBackbone
+mnt-by:         lir-ae-goldip-1-MNT
+mnt-by:         GOLD-MNT
+created:        2025-10-07T19:29:35Z
+last-modified:  2025-10-07T19:29:35Z
+source:         RIPE

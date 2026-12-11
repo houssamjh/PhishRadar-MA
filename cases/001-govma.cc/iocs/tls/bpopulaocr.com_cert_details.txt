@@ -1,0 +1,18 @@
+# Certificate for bpopulaocr.com (from Certificate Transparency via Cert Spotter, retrieved 2026-12-03)
+subject=CN = bpopulaocr.com
+issuer=C = US, O = Let's Encrypt, CN = YE1
+serial=05FEF81EA543BE2AFC5863A27422168204F6
+notBefore=Oct 26 19:13:11 2026 GMT
+notAfter=Jan 24 19:13:10 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:bpopulaocr.com
+ASN1 OID: prime256v1
+NIST CURVE: P-256
+Public Key Algorithm: id-ecPublicKey
+Signature Algorithm: ecdsa-with-SHA384
+Signature Algorithm: ecdsa-with-SHA384
+SHA256 Fingerprint=F0:1E:66:9A:9C:B3:A0:9C:FE:AF:CC:7B:69:C5:CB:09:F4:42:F2:D1:3F:4C:8B:44:AF:D1:9E:9A:50:4A:1D:54
+SHA1 Fingerprint=46:DD:A8:D9:9E:14:83:56:A3:5A:FE:78:AA:09:D5:6E:63:AC:2E:50
+SPKI SHA256=438f8e9cc7d1fae3ed36ca7d4b09287ab6716324263608cb2b1a7ef4795a0673
+SCT timestamp: Oct 26 20:11:41.443 2026 GMT
+SCT timestamp: Oct 26 20:11:42.088 2026 GMT

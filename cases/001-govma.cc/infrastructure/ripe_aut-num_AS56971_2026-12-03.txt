@@ -1,0 +1,21 @@
+% Source: rest.db.ripe.net/search.txt?query-string=AS56971&type-filter=aut-num&flags=no-referenced
+% Retrieved 2026-12-03 ~11:00 UTC. Text copied verbatim.
+
+aut-num:        AS56971
+as-name:        AS56971
+descr:          AS56971 Cloud
+org:            ORG-CGL23-RIPE
+import:         from AS56971:AS-UPLINKS accept ANY
+export:         to AS56971:AS-UPLINKS announce AS56971:AS-PEERS
+import:         from AS41441 accept AS-SPEED-IX
+export:         to AS41441 announce AS56971:AS-PEERS
+import:         from AS218764  accept AS218764
+export:         to AS218764 announce ANY
+admin-c:        LA7667-RIPE
+tech-c:         LA7667-RIPE
+status:         ASSIGNED
+mnt-by:         RIPE-NCC-END-MNT
+mnt-by:         lir-hk-cgiglobal-1-MNT
+created:        2019-10-01T07:33:25Z
+last-modified:  2026-10-11T17:31:20Z
+source:         RIPE

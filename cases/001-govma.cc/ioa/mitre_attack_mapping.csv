@@ -1,0 +1,16 @@
+technique_id,technique,tactic,how it shows here,ioa
+T1583.001,Acquire Infrastructure: Domains,Resource Development,"31 lookalike domains on cheap TLDs, five registrars, same share-dns name servers",IOA-01; IOA-13
+T1583.003,Acquire Infrastructure: Virtual Private Server,Resource Development,"Leased server 94.183.182.143 (AS56971) and two Tencent Cloud servers",IOA-12
+T1588.004,Obtain Capabilities: Digital Certificates,Resource Development,"Let's Encrypt certificates issued in batches",IOA-13
+T1608.003,Stage Capabilities: Install Digital Certificate,Resource Development,"Certificates installed within minutes of registration (govma.cc: 3 minutes)",IOA-13
+T1660,Phishing (Mobile),Initial Access,"SMS lure with a link to the fake fine portal",IOA-01
+T1566.002,Phishing: Spearphishing Link,Initial Access,"Link in the SMS",IOA-01
+T1656,Impersonation,Defense Evasion,"Copy of the Ministry of Justice traffic-fine portal; redirect to the real site at the end",IOA-03; IOA-10
+T1665,Hide Infrastructure,Command and Control,"Geo and User-Agent filtering, decoy blogs, proof-of-work, tarpit listings",IOA-02; IOA-04; IOA-05; IOA-11; IOA-14
+T1027,Obfuscated Files or Information,Defense Evasion,"Obfuscated loader bootstrap; XOR-encoded on-canvas text in the step scripts",IOA-03
+T1614,System Location Discovery,Discovery,"Victim IP geolocation through a list of eight public services",IOA-06
+T1056.003,Input Capture: Web Portal Capture,Collection,"Card form fields streamed as the victim types",IOA-07
+T1071.001,Application Layer Protocol: Web Protocols,Command and Control,"WebSocket over HTTPS between page and operator",IOA-04; IOA-07
+T1573.002,Encrypted Channel: Asymmetric Cryptography,Command and Control,"AES-256-GCM per message, key wrapped with RSA-OAEP",IOA-07
+T1111,Multi-Factor Authentication Interception,Credential Access,"Operator pushes OTP / voice OTP / DTMF / QR prompts to relay bank codes",IOA-08; IOA-09
+T1571,Non-Standard Port,Command and Control,"Back-office API on TCP/8800",IOA-12

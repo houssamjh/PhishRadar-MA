@@ -1,0 +1,85 @@
+# Caido record 5676 | 2026-11-27T15:00:47.262Z | GET / -> 200
+# Source: analyst proxy capture, 2026-11-27. Header values as sent/received.
+
+GET / HTTP/1.1
+Host: govma.cc
+Connection: keep-alive
+sec-ch-ua: "Chromium";v="158", "Not.A/Brand";v="24", "Google Chrome";v="158"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Upgrade-Insecure-Requests: 1
+User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; Nexus 4 Build/KOT49H) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/34.0.1847.114 Mobile Safari/537.36
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: navigate
+Sec-Fetch-User: ?1
+Sec-Fetch-Dest: document
+Accept-Encoding: gzip, deflate, br, zstd
+Accept-Language: fr-FR,fr;q=0.9,en-US;q=0.8,en;q=0.7
+
+
+
+###### RESPONSE ######
+HTTP/1.1 200 OK
+Server: nginx
+Date: Fri, 27 Nov 2026 15:00:46 GMT
+Content-Type: text/html; charset=utf-8
+Connection: keep-alive
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content-Type, Accept, Authorization, X-Shopify-Session
+Access-Control-Allow-Methods: GET, OPTIONS, POST, PUT, DELETE
+Access-Control-Allow-Origin: *
+Cache-Control: no-store
+Content-Security-Policy: script-src 'self' 'unsafe-inline' blob: https://cdn.jsdelivr.net; worker-src 'self' blob:; connect-src 'self' ws: wss: https://cdn.jsdelivr.net https://vladmandic.github.io https://get.geojs.io https://ipwho.is https://ipinfo.io https://api.ip.sb https://ipapi.co https://freeipapi.com https://geolocation-db.com
+Pragma: no-cache
+Vary: Accept-Encoding
+X-Robots-Tag: noindex, nofollow
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 1; mode=block
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Referrer-Policy: strict-origin-when-cross-origin
+Content-Length: 51462
+
+[loader page 51462 bytes, SHA-256 5925c8aeff3caf38a9604ee00e8de9366a0719fe0564d725a54bc9d8180495dc. Inline scripts withheld (hashes shown); bootstrap variables kept]
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
+<link rel="dns-prefetch" href="//govma.cc">
+<link rel="preconnect" href="https://govma.cc" crossorigin>
+<meta name="robots" content="noindex, nofollow">
+<title></title>
+<link rel="icon" href="/templates/JIEYOUTEMPLATE-20261124215436-7C28/assets/images/f44d558d-0dc4-411e-bf2d-d96e5151b9e5.png">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{color-scheme:light only!important}
+body{min-height:100vh;background:#f5f5f5}
+select,option,input,textarea,button{color-scheme:light!important}
+/* 原生 select 可控基线：与编辑器画布对齐，避免边框色/宽度在 WebKit 上「写了像没写」。更具体页面 CSS / #id 可覆盖。排除自定义下拉的隐藏原生控件 */
+select:not(.jy-select-native){-webkit-appearance:none;-moz-appearance:none;appearance:none;box-sizing:border-box;max-width:100%;border:1px solid #ccc;background-color:#fff;color:inherit;font:inherit;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23666' d='M2.5 4.5L6 8.5l3.5-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;background-size:12px;padding-right:28px}
+* { box-sizing: border-box; } body {margin: 0;}.c2a1e7764{position:fixed;top:0;left:0;right:0;bottom:0;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#f5f5f5;}.c2a1e7764 .cc90fcf32{width:40px;height:40px;border:3px solid #e0e0e0;border-top-color:#1890ff;border-radius:50%;animation:spin 1s linear infinite;}.c2a1e7764 .cd2fc06bb{margin-top:16px;color:#666;font-size:14px;}#i7gx1{width:40px;height:40px;border:3px solid #e0e0e0;border-top-color:#45b39d;border-radius:50%;animation:spin 1s linear infinite;}#ivbfj{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:40px;}@keyframes spin{to{transform:rotate(360deg);}}
+</style>
+</head>
+<body>
+<div id="page-content"><body><div class="c2a1e7764" id="i304"><div data-jy-block-id="loading-spinner" class="c9dde9cb9" id="ivbfj"><div class="cc90fcf32" id="i7gx1"></div></div></div></body></div>
+<div id="modal-root"></div>
+<script>
+window.__BASE_PATH__ = "";
+window.__WS_NONCE__ = "75990e1d60a40c5d02a2aaa82acfde83";
+window.__TPL__ = "JIEYOUTEMPLATE-20261124215436-7C28";
+window.__TPL_ID__ = 16;
+window.__OFFICIAL_WEBSITE__ = "https://amendes.justice.gov.ma/";
+window.__RETURN_ALWAYS_HOME__ = 0;
+window.__WS_POW_SEED__ = "29893c33bdf9e38ce7581c3358acd8bf";
+window.__WS_POW_DIFF__ = 3;
+</script>
+<script>
+/* inline script 2 withheld: 1175 bytes, SHA-256 e264f59c66eb49582ba87e55586a37f4c476441a4308cd7b206a8e690d7a99e5 */
+</script>
+<script>
+/* inline script 3 withheld: 34797 bytes, SHA-256 5a8dbf303dbd73d4efc0a86f2aa8c850387d7e073e4c3cbed088db17e742881f */
+</script>
+</body>
+</html>
